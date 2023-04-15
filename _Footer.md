@@ -1,0 +1,1 @@
+https://github.com/ene-os/fantastic-lamp.wiki.git
